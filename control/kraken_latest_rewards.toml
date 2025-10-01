@@ -1,0 +1,51 @@
+# config.toml
+['MINA.S']
+Size = 0
+['DOT28.S']
+Size = 0
+['XTZ.B']
+Size = 0
+['DOT.F']
+Size = 0
+['MINA']
+Size = 0
+['MINA.F']
+Size = 0
+['XTZ']
+Size = 0
+['XTZ.F']
+Size = 0
+['DOT']
+Size = 0
+['GRT.F']
+Size = 0
+['GRT28.S']
+Size = 0
+['USDC.F']
+Size = 0
+['USDT.F']
+Size = 0
+['ZUSD.F']
+Size = 0
+['USD.M']
+Size = 0
+['ZUSD']
+Size = 0
+['KSM.F']
+Size = 0
+['GRT']
+Size = 0
+['TAO.B']
+Size = 0
+['TAO.F']
+Size = 0
+['ATOM.F']
+Size = 0
+['ATOM.S']
+Size = 0
+['DOT.S']
+Size = 0
+['TAO']
+Size = 0
+['ATOM']
+Size = 0
